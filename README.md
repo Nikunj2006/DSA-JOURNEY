@@ -251,6 +251,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1201-ugly-number-iii](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -273,6 +274,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1201-ugly-number-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3934-smallest-unique-subarray](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/3934-smallest-unique-subarray) |
@@ -343,6 +345,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Binary Tree
 |  |
@@ -408,6 +411,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
 |  |
@@ -421,6 +425,22 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
 
 ---
