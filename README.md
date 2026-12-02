@@ -102,6 +102,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 | [0856-score-of-parentheses](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1021-remove-outermost-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -172,6 +173,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/0301-remove-invalid-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1254-number-of-closed-islands) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -181,6 +183,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 | [0001-two-sum](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/0001-two-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1254-number-of-closed-islands) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1357-apply-discount-every-n-orders) |
@@ -221,6 +224,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/0001-two-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1357-apply-discount-every-n-orders) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -282,6 +286,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -330,6 +335,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2076-process-restricted-friend-requests](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2076-process-restricted-friend-requests) |
@@ -358,6 +364,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1254-number-of-closed-islands) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
