@@ -195,6 +195,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2097-valid-arrangement-of-pairs) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -371,6 +372,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 | [1202-smallest-string-with-swaps](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1254-number-of-closed-islands) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -379,6 +381,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2097-valid-arrangement-of-pairs) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -464,6 +467,18 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
 
 ---
