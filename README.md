@@ -127,6 +127,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2104-sum-of-subarray-ranges](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -204,6 +205,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 | [2089-find-target-indices-after-sorting-array](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2256-minimum-average-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -417,6 +419,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 ## Monotonic Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
