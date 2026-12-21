@@ -105,6 +105,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 | [1202-smallest-string-with-swaps](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -149,6 +150,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 | [0678-valid-parenthesis-string](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/0678-valid-parenthesis-string) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
