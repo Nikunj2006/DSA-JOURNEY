@@ -280,6 +280,7 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/1201-ugly-number-iii) |
@@ -516,6 +517,10 @@ Use it to explore problems by category, revisit familiar patterns and discover r
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Nikunj2006/DSA-JOURNEY/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
 
 ---
