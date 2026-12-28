@@ -1,41 +1,42 @@
+
 class Solution {
 public:
     int minLights(vector<int>& lights) {
-        int n = lights.size();
+            int n = lights.size();
 
-                vector<bool> visible(n, false);
+                    vector<int> diff(n + 1, 0);
 
-                        // Mark positions illuminated by existing bulbs
-                                for (int i = 0; i < n; i++) {
-                                            if (lights[i] > 0) {
-                                                            int left = max(0, i - lights[i]);
-                                                                            int right = min(n - 1, i + lights[i]);
+                            // Mark coverage of existing bulbs
+                                    for (int i = 0; i < n; i++) {
+                                                if (lights[i] > 0) {
+                                                                int l = max(0, i - lights[i]);
+                                                                                int r = min(n - 1, i + lights[i]);
 
-                                                                                            for (int j = left; j <= right; j++) {
-                                                                                                                visible[j] = true;
-                                                                                                                                }
-                                                                                                                                            }
-                                                                                                                                                    }
+                                                                                                diff[l]++;
+                                                                                                                diff[r + 1]--;
+                                                                                                                            }
+                                                                                                                                    }
 
-                                                                                                                                                            int ans = 0;
-                                                                                                                                                                    int i = 0;
+                                                                                                                                            int ans = 0;
+                                                                                                                                                    int coverage = 0;
+                                                                                                                                                            int extraRight = -1;
 
-                                                                                                                                                                            // Cover remaining invisible positions greedily
-                                                                                                                                                                                    while (i < n) {
-                                                                                                                                                                                                if (visible[i]) {
-                                                                                                                                                                                                                i++;
-                                                                                                                                                                                                                                continue;
-                                                                                                                                                                                                                                            }
+                                                                                                                                                                    for (int i = 0; i < n; i++) {
+                                                                                                                                                                                coverage += diff[i];
 
-                                                                                                                                                                                                                                                        // Place a new bulb as far right as possible
-                                                                                                                                                                                                                                                                    int pos = min(n - 1, i + 1);
+                                                                                                                                                                                            // Already covered by an existing or additional bulb
+                                                                                                                                                                                                        if (coverage > 0 || i <= extraRight) {
+                                                                                                                                                                                                                        continue;
+                                                                                                                                                                                                                                    }
 
-                                                                                                                                                                                                                                                                                ans++;
+                                                                                                                                                                                                                                                // Place additional bulb at i + 1, if possible
+                                                                                                                                                                                                                                                            int pos = min(n - 1, i + 1);
 
-                                                                                                                                                                                                                                                                                            // New bulb covers [pos - 1, pos + 1]
-                                                                                                                                                                                                                                                                                                        i = pos + 2;
-                                                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                        ans++;
+                                                                                                                                                                                                                                                                                    extraRight = pos + 1;
+                                                                                                                                                                                                                                                                                            }
 
-                                                                                                                                                                                                                                                                                                                        return ans;
-    }
-};
+                                                                                                                                                                                                                                                                                                    return ans;
+                                                                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                                                                        };
+                                                                                                                                                                                                                                                                                                        
